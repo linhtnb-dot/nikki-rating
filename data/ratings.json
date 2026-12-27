@@ -1,7 +1,7 @@
 {
   "version": 2,
   "sample": false,
-  "updatedAt": "2026-12-27T02:44:18Z",
+  "updatedAt": "2026-12-27T09:56:14Z",
   "rule": {
     "confirmRuns": 2,
     "campaignStart": null,
@@ -14,23 +14,23 @@
       "display": 3.8,
       "count": 34062,
       "exact": true,
-      "fetchedAt": "2026-12-27T02:44:18Z",
+      "fetchedAt": "2026-12-27T09:56:14Z",
       "error": null
     },
     "android": {
-      "score": 3.6541,
+      "score": 3.6552,
       "display": 3.6,
-      "count": 263049,
+      "count": 263040,
       "histogram": {
-        "5": 159911,
-        "4": 10987,
-        "3": 8561,
-        "2": 8440,
-        "1": 75150
+        "5": 159970,
+        "4": 10994,
+        "3": 8582,
+        "2": 8400,
+        "1": 75094
       },
       "exact": false,
       "source": "histogram-mean",
-      "fetchedAt": "2026-12-27T02:44:18Z",
+      "fetchedAt": "2026-12-27T09:56:14Z",
       "error": null
     }
   },
@@ -6222,6 +6222,15 @@
       "android": 3.6541,
       "androidDisplay": 3.6,
       "androidCount": 263049
+    },
+    {
+      "t": "2026-12-27T09:56:14Z",
+      "ios": 3.7503,
+      "iosDisplay": 3.8,
+      "iosCount": 34062,
+      "android": 3.6552,
+      "androidDisplay": 3.6,
+      "androidCount": 263040
     }
   ]
 }
